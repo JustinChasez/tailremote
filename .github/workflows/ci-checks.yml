@@ -204,7 +204,7 @@ jobs:
             -DCMAKE_C_FLAGS="-fsanitize=address,undefined -fno-omit-frame-pointer" \
             -DCMAKE_EXE_LINKER_FLAGS="-fsanitize=address,undefined"
           cmake --build build-linux-asan --parallel --target \
-            tailremote test_proc test_tailhttp_guards test_wol test_input_xkb test_update_check test_local_auth test_serve_error_log test_tailscale test_tailscale_proxy_peer test_transfer_sanitize test_vaapi_hevc_geom test_encoder_sw test_portal_pipewire test_sway_displays test_peers_auth test_mdns
+            fangremote test_proc test_tailhttp_guards test_wol test_input_xkb test_update_check test_local_auth test_serve_error_log test_tailscale test_tailscale_proxy_peer test_transfer_sanitize test_vaapi_hevc_geom test_encoder_sw test_portal_pipewire test_sway_displays test_peers_auth test_mdns
           ctest --test-dir build-linux-asan --output-on-failure \
             -R "^(test_proc|test_tailhttp_guards|test_wol|test_input_xkb|test_update_check|test_local_auth|test_serve_error_log|test_tailscale|test_tailscale_proxy_peer|test_transfer_sanitize|test_vaapi_hevc_geom|test_encoder_sw|test_portal_pipewire|test_sway_displays|test_peers_auth|test_mdns)$"
 
@@ -242,13 +242,13 @@ jobs:
 
       - name: Package and verify .deb
         run: |
-          ldd build-linux/tailremote
+          ldd build-linux/fangremote
           ./linux/packaging/deb/build-deb.sh \
-            --binary build-linux/tailremote \
+            --binary build-linux/fangremote \
             --version 0.0.0-ci \
             --arch "${{ matrix.arch }}" \
             --out-dir dist
-          DEB="dist/tailremote_0.0.0-ci_${{ matrix.arch }}.deb"
+          DEB="dist/fangremote_0.0.0-ci_${{ matrix.arch }}.deb"
           dpkg-deb --info "$DEB"
           dpkg-deb --contents "$DEB"
 
@@ -257,7 +257,7 @@ jobs:
     needs: changes
     if: >-
       needs.changes.outputs.macos == 'true' &&
-      (github.repository != 'LewisOrton/tailremote-dev' || github.event_name == 'workflow_dispatch')
+      (github.repository != 'JustinChasez/fangremote-dev' || github.event_name == 'workflow_dispatch')
     runs-on: macos-15
     steps:
       - name: Checkout repository
@@ -274,7 +274,7 @@ jobs:
 
       - name: Run macOS HostHTTPServerTests
         env:
-          TAILREMOTE_SKIP_WEBRTC: '1'
+          FANGREMOTE_SKIP_WEBRTC: '1'
         run: swift test --package-path macos --disable-automatic-resolution --filter HostHTTPServerTests
 
       - name: Run macOS release contract tests

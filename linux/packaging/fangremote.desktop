@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=FangRemote
+Comment=Zero-client remote desktop over Tailscale
+Exec=/usr/bin/fangremote panel
+Icon=fangremote
+StartupWMClass=fangremote
+Terminal=false
+Categories=Network;RemoteAccess;

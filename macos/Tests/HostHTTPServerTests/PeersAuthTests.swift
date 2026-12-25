@@ -1,7 +1,7 @@
 import Darwin
 import Foundation
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 final class PeersAuthTests: XCTestCase {
     private var root: URL!
@@ -77,7 +77,7 @@ final class PeersAuthTests: XCTestCase {
     }
 
     func testPeersEndpointAuthBoundaries() async throws {
-        root = FileManager.default.temporaryDirectory.appendingPathComponent("TailRemote-peers-auth-\(UUID())")
+        root = FileManager.default.temporaryDirectory.appendingPathComponent("FangRemote-peers-auth-\(UUID())")
         let webRoot = root.appendingPathComponent("web")
         try FileManager.default.createDirectory(at: webRoot, withIntermediateDirectories: true)
         try Data("<html></html>".utf8).write(to: webRoot.appendingPathComponent("index.html"))
@@ -147,7 +147,7 @@ final class PeersAuthTests: XCTestCase {
         let localResp = try request(
             "/api/peers",
             hostHeader: "127.0.0.1:\(mainPort)",
-            headers: ["X-TailRemote-Local": srv.localKey],
+            headers: ["X-FangRemote-Local": srv.localKey],
             on: mainPort
         )
         XCTAssertEqual(localResp.status, 200)

@@ -1,6 +1,6 @@
 import AppKit
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 @MainActor
 final class MainMenuTests: XCTestCase {

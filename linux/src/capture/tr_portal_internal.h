@@ -6,7 +6,7 @@
 #include <pthread.h>
 #include <stdatomic.h>
 
-#ifdef TAILREMOTE_HAS_SDBUS
+#ifdef FANGREMOTE_HAS_SDBUS
 #include <systemd/sd-bus.h>
 #endif
 
@@ -67,7 +67,7 @@ struct tr_portal_session {
     bool monitor_started;
     bool monitor_joined;
     atomic_bool monitor_stop;
-#ifdef TAILREMOTE_HAS_SDBUS
+#ifdef FANGREMOTE_HAS_SDBUS
     sd_bus *bus;
     sd_bus_slot *closed_slot;
 #endif
@@ -100,7 +100,7 @@ void tr_portal_monitor_wake(tr_portal_session_t *ps);
 void tr_portal_monitor_stop(tr_portal_session_t *ps);
 void tr_portal_session_notify_closed(tr_portal_session_t *ps);
 
-#ifdef TAILREMOTE_HAS_SDBUS
+#ifdef FANGREMOTE_HAS_SDBUS
 extern const tr_portal_input_ops_t tr_portal_sdbus_input_ops;
 #endif
 

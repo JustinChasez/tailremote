@@ -2,9 +2,9 @@
 
 <br />
 
-<img src="../assets/logo.png" width="88" height="88" alt="TailRemote" />
+<img src="../assets/logo.png" width="88" height="88" alt="FangRemote" />
 
-# TailRemote
+# FangRemote
 
 **最速のリモートデスクトップ。0.5 MB ネイティブホスト（macOS · Windows · Linux）、Tailscale・LAN 対応。**
 
@@ -29,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/hero-light.svg" />
-  <img src="../assets/hero-dark.svg" width="900" alt="TailRemote: 0.5 MB 未満の macOS・Windows・Linux (Wayland) ネイティブホストから最大 120fps ハードウェア HEVC を P2P WebRTC で任意のブラウザへ配信" />
+  <img src="../assets/hero-dark.svg" width="900" alt="FangRemote: 0.5 MB 未満の macOS・Windows・Linux (Wayland) ネイティブホストから最大 120fps ハードウェア HEVC を P2P WebRTC で任意のブラウザへ配信" />
 </picture>
 
 </div>
@@ -38,7 +38,7 @@
 
 > 最新のブラウザはすでに WebRTC 上でハードウェア HEVC デコードに対応し、端末間には暗号化された WireGuard トンネルがあります。それでも従来のリモートデスクトップは、100 MB の Electron クライアントやクラウドアカウント、第三者リレーを要求します。
 >
-> **TailRemote は、そこに欠けていた 0.5 MB のネイティブホストです。** macOS、Windows、または Linux (Wayland) に導入し、PC・iPad・スマートフォンのブラウザでリンクを開くか QR コードを読み取るだけで、最大 120fps の P2P 接続ですぐに画面が表示されます。
+> **FangRemote は、そこに欠けていた 0.5 MB のネイティブホストです。** macOS、Windows、または Linux (Wayland) に導入し、PC・iPad・スマートフォンのブラウザでリンクを開くか QR コードを読み取るだけで、最大 120fps の P2P 接続ですぐに画面が表示されます。
 
 <br />
 
@@ -47,20 +47,20 @@
 AI エージェントにインストールを任せる：
 
 ```text
-https://tailremote.com/SKILL.md を読んで、このマシンに TailRemote をインストールしてください。
+https://tailremote.com/SKILL.md を読んで、このマシンに FangRemote をインストールしてください。
 ```
 
 従来の手順で手動インストールする場合：
 
 | プラットフォーム | 要件 | 直接ダウンロード |
 | :--- | :--- | :--- |
-| **macOS** | macOS 13.0+ (Apple Silicon) | [TailRemote-arm64.dmg](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg) (0.57 MB) · [R2 ミラー](https://dl.tailremote.com/releases/latest/TailRemote-arm64.dmg) |
-| **Windows** | Windows 10 / 11 (x64) | [TailRemote-windows-x64-setup.exe](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe) (0.53 MB) · [ポータブル .zip](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64.zip) · [R2 ミラー](https://dl.tailremote.com/releases/latest/TailRemote-windows-x64-setup.exe) |
-| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/LewisOrton/tailremote/releases/latest) (~0.30 MB) · [対応マトリクス](../../linux/README.md) |
+| **macOS** | macOS 13.0+ (Apple Silicon) | [FangRemote-arm64.dmg](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-arm64.dmg) (0.57 MB) |
+| **Windows** | Windows 10 / 11 (x64) | [FangRemote-windows-x64-setup.exe](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64-setup.exe) (0.53 MB) · [ポータブル .zip](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64.zip) |
+| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/JustinChasez/fangremote/releases/latest) (~0.30 MB) · [対応マトリクス](../../linux/README.md) |
 
-1. **ホストを導入** - macOS では **TailRemote.app** を `/Applications` にドラッグして**画面収録**と**アクセシビリティ**を許可します。Windows では単一ファイルインストーラを実行します（詳細は [windows/README.md](../../windows/README.md)）。Linux (Wayland) では `.pkg.tar.zst` または `.deb` パッケージをインストールして `tailremote-host.service` を有効化します（対応マトリクス全文は [linux/README.md](../../linux/README.md) を参照）。
-2. **HTTPS 証明書を有効化** - [Tailscale 管理コンソール](https://login.tailscale.com/admin/dns) で HTTPS 証明書を有効にするか、TailRemote を **LAN / VPN** モードへ切り替えます（ローカル LAN、Headscale、NetBird、ZeroTier、カスタム WireGuard 対応）。
-3. **接続** - 任意のブラウザで `https://<your-machine>.ts.net:7443` を開くか、TailRemote ウィンドウの QR コードを読み取ります。TailRemote ビューアアプリは不要です（Tailscale モードでは閲覧端末が tailnet に接続済みである必要があり、LAN / VPN モードではそのまま開けます）。
+1. **ホストを導入** - macOS では **FangRemote.app** を `/Applications` にドラッグして**画面収録**と**アクセシビリティ**を許可します。Windows では単一ファイルインストーラを実行します（詳細は [windows/README.md](../../windows/README.md)）。Linux (Wayland) では `.pkg.tar.zst` または `.deb` パッケージをインストールして `fangremote-host.service` を有効化します（対応マトリクス全文は [linux/README.md](../../linux/README.md) を参照）。
+2. **HTTPS 証明書を有効化** - [Tailscale 管理コンソール](https://login.tailscale.com/admin/dns) で HTTPS 証明書を有効にするか、FangRemote を **LAN / VPN** モードへ切り替えます（ローカル LAN、Headscale、NetBird、ZeroTier、カスタム WireGuard 対応）。
+3. **接続** - 任意のブラウザで `https://<your-machine>.ts.net:7443` を開くか、FangRemote ウィンドウの QR コードを読み取ります。FangRemote ビューアアプリは不要です（Tailscale モードでは閲覧端末が tailnet に接続済みである必要があり、LAN / VPN モードではそのまま開けます）。
 
 > **厳格な Tailscale ACL / ファイアウォール環境:** Web UI は `tcp:7443` を、WebRTC メディアは動的な P2P UDP（`udp:*`）を使用します。ICE が `checking` で止まらないよう、ビューアからホストへの両方の通信を許可してください。
 
@@ -72,14 +72,14 @@ https://tailremote.com/SKILL.md を読んで、このマシンに TailRemote を
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/compare-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/compare-light.svg" />
-  <img src="../assets/compare-dark.svg" width="800" alt="TailRemote と TeamViewer、RustDesk、Parsec、Moonlight + Sunshine の機能比較" />
+  <img src="../assets/compare-dark.svg" width="800" alt="FangRemote と TeamViewer、RustDesk、Parsec、Moonlight + Sunshine の機能比較" />
 </picture>
 </div>
 
 <details>
 <summary>完全なテキスト比較表を表示</summary>
 
-| | **TailRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
+| | **FangRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ブラウザー操作（アプリ不要）** | **すべてのブラウザー** | 有料 / アカウント | Pro / プレビュー | Chromium（Windows ホスト） | 非対応 |
 | **ホストサイズ** | **~0.5 MB** (macOS / Win / Linux) | 65–200 MB | 26–89 MB | インストール後 50–120 MB（ダウンローダー 3–5 MB） | 10–43 MB (Sunshine) |
@@ -104,13 +104,13 @@ https://tailremote.com/SKILL.md を読んで、このマシンに TailRemote を
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/arch-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/arch-light.svg" />
-  <img src="../assets/arch-dark.svg" width="900" alt="TailRemote ゼロリレー P2P アーキテクチャ：任意のブラウザから Tailscale WireGuard または LAN 経由で macOS・Windows・Linux ホストへ WebRTC DTLS/SRTP で直接接続" />
+  <img src="../assets/arch-dark.svg" width="900" alt="FangRemote ゼロリレー P2P アーキテクチャ：任意のブラウザから Tailscale WireGuard または LAN 経由で macOS・Windows・Linux ホストへ WebRTC DTLS/SRTP で直接接続" />
 </picture>
 <br /><br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/stack-light.svg" />
-  <img src="../assets/stack-dark.svg" width="900" alt="TailRemote ゼロフレームワーク・ネイティブ構成：ScreenCaptureKit・DXGI・Wayland/PipeWire キャプチャ、VideoToolbox・NVENC/AMF/QSV・VA-API ハードウェア HEVC、独自 TailRTC を採用（Electron / Qt 不使用）" />
+  <img src="../assets/stack-dark.svg" width="900" alt="FangRemote ゼロフレームワーク・ネイティブ構成：ScreenCaptureKit・DXGI・Wayland/PipeWire キャプチャ、VideoToolbox・NVENC/AMF/QSV・VA-API ハードウェア HEVC、独自 TailRTC を採用（Electron / Qt 不使用）" />
 </picture>
 </div>
 
@@ -125,14 +125,14 @@ https://tailremote.com/SKILL.md を読んで、このマシンに TailRemote を
 
 ## CLI と AI Agent 自動化
 
-macOS・Windows・Linux のすべてで、人間にも AI エージェントにも読みやすいプレーンテキスト出力の `tailremote` CLI を同梱しています（詳細は [SKILL.md](../../SKILL.md)）：
+macOS・Windows・Linux のすべてで、人間にも AI エージェントにも読みやすいプレーンテキスト出力の `fangremote` CLI を同梱しています（詳細は [SKILL.md](../../SKILL.md)）：
 
 ```sh
-tailremote start                                           # ホストをサイレント起動して URL を表示 (Linux: tailremote up)
-tailremote status                                          # URL・ディスプレイ・権限・セッション・ピア一覧を表示
-tailremote wake <peer|mac>                                 # LAN または Tailnet リレー経由でスリープ中のピアを起動 (macOS / Windows)
-tailremote display add --width 1920 --height 1080 --hidpi  # 2x HiDPI 仮想ディスプレイを作成 (macOS)
-tailremote stop                                            # ホストを停止 (Linux: systemctl --user stop tailremote-host.service)
+fangremote start                                           # ホストをサイレント起動して URL を表示 (Linux: fangremote up)
+fangremote status                                          # URL・ディスプレイ・権限・セッション・ピア一覧を表示
+fangremote wake <peer|mac>                                 # LAN または Tailnet リレー経由でスリープ中のピアを起動 (macOS / Windows)
+fangremote display add --width 1920 --height 1080 --hidpi  # 2x HiDPI 仮想ディスプレイを作成 (macOS)
+fangremote stop                                            # ホストを停止 (Linux: systemctl --user stop fangremote-host.service)
 ```
 
 <details>
@@ -143,7 +143,7 @@ tailremote stop                                            # ホストを停止 
 ```sh
 # macOS (Swift 5.10+ / Xcode Command Line Tools)
 ./macos/install.sh
-open ~/Applications/TailRemote.app
+open ~/Applications/FangRemote.app
 
 # Windows (CMake 3.24+ / Visual Studio 2022 Build Tools)
 .\windows\build.ps1 -Architecture x64
@@ -161,15 +161,15 @@ Apple 公証（`macos/release.sh`）、ベンチマーク、E2E テスト手順�
 
 ## 設計思想
 
-TailRemote は明確な設計方針のもとクリーンルーム方式で開発している**オープンソース（外部コントリビューション非対応）プロジェクト**のため、外部からの Pull Request やコードパッチ・実装案は受け付けていません（外部 PR は自動でクローズされます）。再現手順付きの明確なバグ報告、テストケース、`tailremote status` を含む実環境での診断情報、機能や設計の方向性に関する提案を [Issue](https://github.com/LewisOrton/tailremote/issues) でお寄せいただけると大きな助けになります。
+FangRemote は明確な設計方針のもとクリーンルーム方式で開発している**オープンソース（外部コントリビューション非対応）プロジェクト**のため、外部からの Pull Request やコードパッチ・実装案は受け付けていません（外部 PR は自動でクローズされます）。再現手順付きの明確なバグ報告、テストケース、`fangremote status` を含む実環境での診断情報、機能や設計の方向性に関する提案を [Issue](https://github.com/JustinChasez/fangremote/issues) でお寄せいただけると大きな助けになります。
 
 <br />
 
 ## サポート
 
-TailRemote が有料リモートデスクトップの代わりになったり日々の作業に役立ったら、今後の開発を応援していただけると嬉しいです：
+FangRemote が有料リモートデスクトップの代わりになったり日々の作業に役立ったら、今後の開発を応援していただけると嬉しいです：
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20TailRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20FangRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
 
 ---
 

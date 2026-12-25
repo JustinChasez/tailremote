@@ -104,9 +104,9 @@
   <line x1="476" y1="288" x2="856" y2="288" stroke="#ffffff" stroke-opacity="0.07"/>
 
   <text x="476" y="312" class="sans" font-size="13.5" font-weight="650" fill="#f4f4f5">Binary Footprint (Signed .dmg vs FW)</text>
-  <text x="476" y="327" class="mono" font-size="10.5" fill="#71717a">Full signed TailRemote app vs WebRTC.framework arm64</text>
+  <text x="476" y="327" class="mono" font-size="10.5" fill="#71717a">Full signed FangRemote app vs WebRTC.framework arm64</text>
   <text x="856" y="312" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="#34d399">-96%</text>
-  <text x="476" y="348.5" class="sans" font-size="12" font-weight="600" fill="#34d399">TailRemote</text>
+  <text x="476" y="348.5" class="sans" font-size="12" font-weight="600" fill="#34d399">FangRemote</text>
   <rect x="568" y="338" width="192" height="12" rx="6" fill="#1e2536"/>
   <rect x="568" y="338" width="8.0" height="12" rx="6" fill="#10b981"/>
   <text x="856" y="348.5" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#34d399">0.49 MB</text>

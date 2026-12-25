@@ -160,7 +160,7 @@ int main(void) {
     assert(dir != NULL);
     char settings_path[512];
     snprintf(settings_path, sizeof(settings_path), "%s/settings.json", dir);
-    assert(setenv("TAILREMOTE_SETTINGS_PATH", settings_path, 1) == 0);
+    assert(setenv("FANGREMOTE_SETTINGS_PATH", settings_path, 1) == 0);
 
     tr_wol_cached_peer_t cached;
     memset(&cached, 0, sizeof(cached));
@@ -206,7 +206,7 @@ int main(void) {
     snprintf(req, sizeof(req),
              "GET /api/peers HTTP/1.1\r\n"
              "Host: 127.0.0.1:%u\r\n"
-             "X-TailRemote-Local: %s\r\n"
+             "X-FangRemote-Local: %s\r\n"
              "Connection: close\r\n\r\n",
              (unsigned)main_port, host->local_key);
     http_reply_t r = send_http(main_port, req);
@@ -305,7 +305,7 @@ int main(void) {
     (void)unlink(wol_path);
     (void)unlink(settings_path);
     (void)rmdir(dir);
-    unsetenv("TAILREMOTE_SETTINGS_PATH");
+    unsetenv("FANGREMOTE_SETTINGS_PATH");
 
     printf("test_peers_auth: PASS\n");
     return 0;

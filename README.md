@@ -2,9 +2,9 @@
 
 <br />
 
-<img src="docs/assets/logo.png" width="88" height="88" alt="TailRemote" />
+<img src="docs/assets/logo.png" width="88" height="88" alt="FangRemote" />
 
-# TailRemote
+# FangRemote
 
 **The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux) over Tailscale & LAN.**
 
@@ -29,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light.svg" />
-  <img src="docs/assets/hero-dark.svg" width="900" alt="TailRemote: under-0.5 MB native macOS, Windows, and Linux (Wayland) remote desktop host streaming 120fps hardware HEVC via P2P WebRTC to any browser over Tailscale or LAN" />
+  <img src="docs/assets/hero-dark.svg" width="900" alt="FangRemote: under-0.5 MB native macOS, Windows, and Linux (Wayland) remote desktop host streaming 120fps hardware HEVC via P2P WebRTC to any browser over Tailscale or LAN" />
 </picture>
 
 </div>
@@ -38,7 +38,7 @@
 
 > Every modern browser already decodes hardware HEVC over WebRTC. Your devices already share an encrypted WireGuard tunnel. Yet remote desktop software still demands 100 MB Electron clients, cloud accounts, and third-party relays.
 >
-> **TailRemote is the missing 0.5 MB native host.** Install it on macOS, Windows, or Linux (Wayland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.
+> **FangRemote is the missing 0.5 MB native host.** Install it on macOS, Windows, or Linux (Wayland), open a link or scan a QR code on any desktop, iPad, or phone, and your screen is right there - at up to 120fps, peer-to-peer.
 
 <br />
 
@@ -48,7 +48,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/bench-apps-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/bench-apps-light.svg" />
-  <img src="docs/assets/bench-apps-dark.svg" width="900" alt="TailRemote 9-App Benchmark (240 ms RTT)" />
+  <img src="docs/assets/bench-apps-dark.svg" width="900" alt="FangRemote 9-App Benchmark (240 ms RTT)" />
 </picture>
 
 <sub>**[▶ 4K60 Video](https://www.youtube.com/watch?v=Bq3B-bukrRM)** · **[Full Report](https://tailremote.com/blog/fastest-remote-desktop-benchmark)** · **[Mac Benchmark](https://tailremote.com/blog/best-remote-desktop-for-mac-benchmark)** · **[Benchmark Repo](https://github.com/LewisOrton/remote-desktop-benchmark)**</sub>
@@ -61,20 +61,20 @@
 Ask your agent to install it:
 
 ```text
-Read https://tailremote.com/SKILL.md and install TailRemote on this machine.
+Read https://tailremote.com/SKILL.md and install FangRemote on this machine.
 ```
 
 Or, if you prefer the traditional way:
 
 | Platform | Requirements | Direct Download |
 | :--- | :--- | :--- |
-| **macOS** | macOS 13.0+ (Apple Silicon) | [TailRemote-arm64.dmg](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg) (0.57 MB) · [R2 Mirror](https://dl.tailremote.com/releases/latest/TailRemote-arm64.dmg) |
-| **Windows** | Windows 10 / 11 (x64) | [TailRemote-windows-x64-setup.exe](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe) (0.53 MB) · [Portable .zip](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64.zip) · [R2 Mirror](https://dl.tailremote.com/releases/latest/TailRemote-windows-x64-setup.exe) |
-| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/LewisOrton/tailremote/releases/latest) (~0.30 MB) · [Support Matrix](linux/README.md) |
+| **macOS** | macOS 13.0+ (Apple Silicon) | [FangRemote-arm64.dmg](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-arm64.dmg) (0.57 MB) |
+| **Windows** | Windows 10 / 11 (x64) | [FangRemote-windows-x64-setup.exe](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64-setup.exe) (0.53 MB) · [Portable .zip](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64.zip) |
+| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/JustinChasez/fangremote/releases/latest) (~0.30 MB) · [Support Matrix](linux/README.md) |
 
-1. **Install the host** on the machine you want to control - on macOS, drag **TailRemote.app** to `/Applications` and grant **Screen Recording** & **Accessibility**; on Windows, run the single-file installer (see [windows/README.md](windows/README.md)); on Linux (Wayland), install the `.pkg.tar.zst` or `.deb` package and enable `tailremote-host.service` (see [linux/README.md](linux/README.md) for the full support matrix).
-2. **Enable HTTPS Certificates** in your [Tailscale Admin Console](https://login.tailscale.com/admin/dns) - or switch TailRemote to **LAN / VPN** mode for local networks, Headscale, NetBird, ZeroTier, or custom WireGuard.
-3. **Connect** by opening `https://<your-machine>.ts.net:7443` in any browser or scanning the QR code in TailRemote - no TailRemote viewer app needed (in Tailscale mode, your viewing device needs tailnet access; in LAN / VPN mode, open directly).
+1. **Install the host** on the machine you want to control - on macOS, drag **FangRemote.app** to `/Applications` and grant **Screen Recording** & **Accessibility**; on Windows, run the single-file installer (see [windows/README.md](windows/README.md)); on Linux (Wayland), install the `.pkg.tar.zst` or `.deb` package and enable `fangremote-host.service` (see [linux/README.md](linux/README.md) for the full support matrix).
+2. **Enable HTTPS Certificates** in your [Tailscale Admin Console](https://login.tailscale.com/admin/dns) - or switch FangRemote to **LAN / VPN** mode for local networks, Headscale, NetBird, ZeroTier, or custom WireGuard.
+3. **Connect** by opening `https://<your-machine>.ts.net:7443` in any browser or scanning the QR code in FangRemote - no FangRemote viewer app needed (in Tailscale mode, your viewing device needs tailnet access; in LAN / VPN mode, open directly).
 
 > **Restrictive Tailscale grants / firewalls:** the web UI uses `tcp:7443`, while WebRTC media uses ephemeral peer-to-peer UDP (`udp:*`). Allow both from viewer to host so ICE does not stall at `checking`.
 
@@ -86,14 +86,14 @@ Or, if you prefer the traditional way:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/compare-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/compare-light.svg" />
-  <img src="docs/assets/compare-dark.svg" width="800" alt="TailRemote feature comparison matrix against TeamViewer, RustDesk, Parsec, and Moonlight + Sunshine: 0.5 MB native host, any browser viewer without an app, no vendor account or paywall, 120fps hardware HEVC, built-in virtual display and screen match, remote unlock, agent-friendly CLI and SKILL.md, Linux Wayland host, and Windows HDR10" />
+  <img src="docs/assets/compare-dark.svg" width="800" alt="FangRemote feature comparison matrix against TeamViewer, RustDesk, Parsec, and Moonlight + Sunshine: 0.5 MB native host, any browser viewer without an app, no vendor account or paywall, 120fps hardware HEVC, built-in virtual display and screen match, remote unlock, agent-friendly CLI and SKILL.md, Linux Wayland host, and Windows HDR10" />
 </picture>
 </div>
 
 <details>
 <summary>View full text comparison table</summary>
 
-| | **TailRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
+| | **FangRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Browser viewer (no viewer app)** | **Any browser** | Paid / account | Pro / preview | Chromium (Windows hosts) | No |
 | **Host size** | **~0.5 MB** (macOS / Win / Linux) | 65–200 MB | 26–89 MB | 50–120 MB installed (3–5 MB downloader) | 10–43 MB (Sunshine) |
@@ -118,19 +118,19 @@ Or, if you prefer the traditional way:
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/arch-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/arch-light.svg" />
-  <img src="docs/assets/arch-dark.svg" width="900" alt="TailRemote zero-relay P2P architecture: any browser connects directly to the macOS, Windows, or Linux host via WebRTC DTLS/SRTP over Tailscale WireGuard or LAN with no cloud server" />
+  <img src="docs/assets/arch-dark.svg" width="900" alt="FangRemote zero-relay P2P architecture: any browser connects directly to the macOS, Windows, or Linux host via WebRTC DTLS/SRTP over Tailscale WireGuard or LAN with no cloud server" />
 </picture>
 <br /><br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/stack-light.svg" />
-  <img src="docs/assets/stack-dark.svg" width="900" alt="TailRemote zero-framework native stack: ScreenCaptureKit, DXGI, and Wayland/PipeWire capture; VideoToolbox, NVENC/AMF/QSV, and VA-API HEVC encoding; and custom TailRTC without Electron or Qt" />
+  <img src="docs/assets/stack-dark.svg" width="900" alt="FangRemote zero-framework native stack: ScreenCaptureKit, DXGI, and Wayland/PipeWire capture; VideoToolbox, NVENC/AMF/QSV, and VA-API HEVC encoding; and custom TailRTC without Electron or Qt" />
 </picture>
 <br /><br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://tailremote.com/api/size-history.svg?theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://tailremote.com/api/size-history.svg?theme=light" />
-  <img src="https://tailremote.com/api/size-history.svg?theme=dark" width="900" alt="TailRemote release binary size history chart: signed macOS .dmg, Windows setup.exe, and Linux packages tracked against the 500 KB ceiling across releases" />
+  <img src="https://tailremote.com/api/size-history.svg?theme=dark" width="900" alt="FangRemote release binary size history chart: signed macOS .dmg, Windows setup.exe, and Linux packages tracked against the 500 KB ceiling across releases" />
 </picture>
 </div>
 
@@ -210,14 +210,14 @@ All three hosts replace third-party HTTP libraries (`FlyingFox 0.27.1` on macOS,
 
 ## CLI & AI Agents
 
-macOS, Windows, and Linux ship a clean `tailremote` CLI with plain-text output for humans and AI agents (see [SKILL.md](SKILL.md)):
+macOS, Windows, and Linux ship a clean `fangremote` CLI with plain-text output for humans and AI agents (see [SKILL.md](SKILL.md)):
 
 ```sh
-tailremote start                                           # Start host silently & print URL (Linux: tailremote up)
-tailremote status                                          # URL, displays, permissions, active sessions & peers
-tailremote wake <peer|mac>                                 # Wake a sleeping peer over LAN or Tailnet relay (macOS / Windows)
-tailremote display add --width 1920 --height 1080 --hidpi  # Create a 2x HiDPI virtual display (macOS)
-tailremote stop                                            # Stop host (Linux: systemctl --user stop tailremote-host.service)
+fangremote start                                           # Start host silently & print URL (Linux: fangremote up)
+fangremote status                                          # URL, displays, permissions, active sessions & peers
+fangremote wake <peer|mac>                                 # Wake a sleeping peer over LAN or Tailnet relay (macOS / Windows)
+fangremote display add --width 1920 --height 1080 --hidpi  # Create a 2x HiDPI virtual display (macOS)
+fangremote stop                                            # Stop host (Linux: systemctl --user stop fangremote-host.service)
 ```
 
 <details>
@@ -228,7 +228,7 @@ tailremote stop                                            # Stop host (Linux: s
 ```sh
 # macOS (Swift 5.10+ / Xcode Command Line Tools)
 ./macos/install.sh
-open ~/Applications/TailRemote.app
+open ~/Applications/FangRemote.app
 
 # Windows (CMake 3.24+ / Visual Studio 2022 Build Tools)
 .\windows\build.ps1 -Architecture x64
@@ -246,7 +246,7 @@ See **[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md)** for Apple notarization (`maco
 
 ## Philosophy
 
-TailRemote is an **opinionated, open-source** (not open-contribution) project maintained clean-room, so external pull requests and suggested code patches or implementations are not needed or accepted (PRs are closed automatically). What genuinely helps is opening an [Issue](https://github.com/LewisOrton/tailremote/issues) with clear bug reports and reproduction steps, test cases, real-world diagnostics (including `tailremote status`), or feature and design directions.
+FangRemote is an **opinionated, open-source** (not open-contribution) project maintained clean-room, so external pull requests and suggested code patches or implementations are not needed or accepted (PRs are closed automatically). What genuinely helps is opening an [Issue](https://github.com/JustinChasez/fangremote/issues) with clear bug reports and reproduction steps, test cases, real-world diagnostics (including `fangremote status`), or feature and design directions.
 
 <br />
 
@@ -256,7 +256,7 @@ TailRemote is an **opinionated, open-source** (not open-contribution) project ma
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://tailremote.com/api/stars.svg?theme=dark" />
   <source media="(prefers-color-scheme: light)" srcset="https://tailremote.com/api/stars.svg?theme=light" />
-  <img src="https://tailremote.com/api/stars.svg?theme=dark" width="900" alt="TailRemote GitHub Star History chart" />
+  <img src="https://tailremote.com/api/stars.svg?theme=dark" width="900" alt="FangRemote GitHub Star History chart" />
 </picture>
 </div>
 
@@ -264,9 +264,9 @@ TailRemote is an **opinionated, open-source** (not open-contribution) project ma
 
 ## Support
 
-If TailRemote replaced a paid remote desktop subscription or saved you a headache, consider supporting ongoing development:
+If FangRemote replaced a paid remote desktop subscription or saved you a headache, consider supporting ongoing development:
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20TailRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20FangRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
 
 ---
 

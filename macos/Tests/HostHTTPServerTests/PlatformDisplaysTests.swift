@@ -1,6 +1,6 @@
 import CoreGraphics
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 final class PlatformDisplaysTests: XCTestCase {
     @MainActor

@@ -140,7 +140,7 @@ int tr_panel_render_preview(const tr_panel_config_t *cfg) {
     tr_panel_state_t st;
     tr_panel_populate_preview_state(&st);
     tr_panel_apply_preview_update_sheet(&st, cfg->preview_update_sheet);
-    const char *shadow_env = getenv("TAILREMOTE_PREVIEW_SHADOW");
+    const char *shadow_env = getenv("FANGREMOTE_PREVIEW_SHADOW");
     if (shadow_env && shadow_env[0] && shadow_env[0] != '0') {
         st.shadow_pad = TR_SHADOW_PAD;
     }
@@ -179,7 +179,7 @@ int tr_panel_render_preview(const tr_panel_config_t *cfg) {
     }
     printf("Rendered %dx%d (%dx HiDPI) preview -> %s (theme: %s)\n",
            w * scale, h * scale, scale, cfg->render_preview_path,
-           pal.omarchy_detected ? pal.theme_name : "TailRemote Dark");
+           pal.omarchy_detected ? pal.theme_name : "FangRemote Dark");
     return 0;
 }
 

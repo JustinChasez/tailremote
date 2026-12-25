@@ -35,7 +35,7 @@ void tr_host_write_display_json(tr_jb_t *jb, const tr_display_t *d) {
 
 static void write_update_json(tr_jb_t *jb, const tr_update_info_t *upd) {
     tr_jb_obj_begin(jb);
-    tr_jb_kv_str(jb, "current", TAILREMOTE_VERSION);
+    tr_jb_kv_str(jb, "current", FANGREMOTE_VERSION);
     if (upd && upd->available && upd->latest[0]) {
         tr_jb_kv_str(jb, "available", upd->latest);
         tr_jb_kv_str(jb, "latest", upd->latest);
@@ -447,7 +447,7 @@ void tr_host_handle_device(tr_host_t *host, tailhttp_conn_t *conn,
     tr_jb_t jb;
     tr_jb_init(&jb, 256);
     tr_jb_obj_begin(&jb);
-    tr_jb_kv_str(&jb, "service", "tailremote");
+    tr_jb_kv_str(&jb, "service", "fangremote");
     tr_jb_kv_str(&jb, "name", hostname);
     tr_jb_kv_str(&jb, "deviceType", host->device_type ? host->device_type : "desktop");
     tr_jb_kv_str(&jb, "language", "en");

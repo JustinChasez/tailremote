@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 final class TSAccessTests: XCTestCase {
     private var tempDir: URL!
@@ -778,7 +778,7 @@ final class TSAccessTests: XCTestCase {
             XCTAssertThrowsError(try TSAccess.evaluateServeConfig(cfg, authority: "new-mac.tail12345.ts.net:7443")) { error in
                 XCTAssertEqual(
                     error.localizedDescription,
-                    "Tailscale port 7443 is public. TailRemote requires a private Serve route."
+                    "Tailscale port 7443 is public. FangRemote requires a private Serve route."
                 )
             }
         }

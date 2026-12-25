@@ -1,5 +1,5 @@
-#ifndef TAILREMOTE_TAR_UNPACK_H
-#define TAILREMOTE_TAR_UNPACK_H
+#ifndef FANGREMOTE_TAR_UNPACK_H
+#define FANGREMOTE_TAR_UNPACK_H
 
 #ifndef WIN32_LEAN_AND_MEAN
 #define WIN32_LEAN_AND_MEAN
@@ -24,4 +24,4 @@ int TrTarExtractStrict(const uint8_t *data, size_t size, const wchar_t *stageDir
 }
 #endif
 
-#endif /* TAILREMOTE_TAR_UNPACK_H */
+#endif /* FANGREMOTE_TAR_UNPACK_H */

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386" role="img" aria-label="TailRemote Software Architecture (Dark)">
-  <title>TailRemote Zero-Framework Software Architecture</title>
-  <desc>Diagram of TailRemote's native macOS, Windows, and Omarchy (Linux C11) stack using ScreenCaptureKit, DXGI, Hyprland, VideoToolbox, NVENC/AMF/QSV, VA-API hardware HEVC, and custom TailRTC without Electron or Qt.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386" role="img" aria-label="FangRemote Software Architecture (Dark)">
+  <title>FangRemote Zero-Framework Software Architecture</title>
+  <desc>Diagram of FangRemote's native macOS, Windows, and Omarchy (Linux C11) stack using ScreenCaptureKit, DXGI, Hyprland, VideoToolbox, NVENC/AMF/QSV, VA-API hardware HEVC, and custom TailRTC without Electron or Qt.</desc>
   <defs>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, sans-serif; }

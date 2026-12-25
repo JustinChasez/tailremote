@@ -437,7 +437,7 @@ int tr_capture_ensure_headless(int width, int height, int fps, float scale,
         return -1;
     }
 
-    const char *mon_name = "TAILREMOTE";
+    const char *mon_name = "FANGREMOTE";
     tr_display_t list[TR_MAX_OUTPUTS];
     int n = list_displays_hypr(list, TR_MAX_OUTPUTS);
     if (n < 0) {
@@ -452,9 +452,9 @@ int tr_capture_ensure_headless(int width, int height, int fps, float scale,
     }
 
     if (!exists) {
-        const char *create_argv[] = {"hyprctl", "output", "create", "headless", "TAILREMOTE", NULL};
+        const char *create_argv[] = {"hyprctl", "output", "create", "headless", "FANGREMOTE", NULL};
         if (run_hyprctl(create_argv, NULL, NULL) != 0) {
-            fprintf(stderr, "[capture] hyprctl output create headless TAILREMOTE failed\n");
+            fprintf(stderr, "[capture] hyprctl output create headless FANGREMOTE failed\n");
             return -1;
         }
     }
@@ -513,7 +513,7 @@ int tr_capture_ensure_headless(int width, int height, int fps, float scale,
 
 int tr_capture_remove_headless(const char *name) {
     if (has_hyprland_sig()) {
-        const char *target = (name && name[0]) ? name : "TAILREMOTE";
+        const char *target = (name && name[0]) ? name : "FANGREMOTE";
         const char *argv[] = {"hyprctl", "output", "remove", target, NULL};
         return run_hyprctl(argv, NULL, NULL);
     }

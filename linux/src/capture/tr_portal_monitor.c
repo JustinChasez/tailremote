@@ -427,7 +427,7 @@ static void *portal_monitor_thread_main(void *arg) {
         short bus_events = 0;
         bool notify_closed = false;
 
-#ifdef TAILREMOTE_HAS_SDBUS
+#ifdef FANGREMOTE_HAS_SDBUS
         pthread_mutex_lock(&ps->mu);
         tr_portal_eis_dispatch(ps);
         eis_fd = tr_portal_eis_fd(ps);

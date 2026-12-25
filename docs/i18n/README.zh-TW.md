@@ -2,9 +2,9 @@
 
 <br />
 
-<img src="../assets/logo.png" width="88" height="88" alt="TailRemote" />
+<img src="../assets/logo.png" width="88" height="88" alt="FangRemote" />
 
-# TailRemote
+# FangRemote
 
 **最快的遠端桌面。0.5 MB 原生被控端（macOS · Windows · Linux），透過 Tailscale 與區域網路連線。**
 
@@ -29,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/hero-light.svg" />
-  <img src="../assets/hero-dark.svg" width="900" alt="TailRemote: 小於 0.5 MB 的 macOS、Windows 與 Linux (Wayland) 原生主機端，透過 P2P WebRTC 向任意瀏覽器串流 120fps 硬體 HEVC" />
+  <img src="../assets/hero-dark.svg" width="900" alt="FangRemote: 小於 0.5 MB 的 macOS、Windows 與 Linux (Wayland) 原生主機端，透過 P2P WebRTC 向任意瀏覽器串流 120fps 硬體 HEVC" />
 </picture>
 
 </div>
@@ -38,7 +38,7 @@
 
 > 現代瀏覽器早已原生支援 WebRTC 硬體 HEVC 解碼，你的裝置之間也早有加密的 WireGuard 通道。但遠端桌面軟體仍然要求安裝上百 MB 的 Electron 用戶端、註冊雲端帳號與第三方中繼伺服器。
 >
-> **TailRemote 就是那塊缺失的 0.5 MB 原生主機端。** 在 macOS、Windows 或 Linux (Wayland) 上安裝後，用任意電腦、iPad 或手機瀏覽器開啟連結或掃描 QR Code 即可直連 - 最高 120fps，點對點 P2P。
+> **FangRemote 就是那塊缺失的 0.5 MB 原生主機端。** 在 macOS、Windows 或 Linux (Wayland) 上安裝後，用任意電腦、iPad 或手機瀏覽器開啟連結或掃描 QR Code 即可直連 - 最高 120fps，點對點 P2P。
 
 <br />
 
@@ -47,20 +47,20 @@
 請你的 Agent 自動安裝：
 
 ```text
-請閱讀 https://tailremote.com/SKILL.md 並在這台電腦上安裝 TailRemote。
+請閱讀 https://tailremote.com/SKILL.md 並在這台電腦上安裝 FangRemote。
 ```
 
 或者，如果你更習慣傳統方式：
 
 | 平台 | 系統需求 | 直接下載 |
 | :--- | :--- | :--- |
-| **macOS** | macOS 13.0+ (Apple Silicon) | [TailRemote-arm64.dmg](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg) (0.57 MB) · [R2 鏡像](https://dl.tailremote.com/releases/latest/TailRemote-arm64.dmg) |
-| **Windows** | Windows 10 / 11 (x64) | [TailRemote-windows-x64-setup.exe](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64-setup.exe) (0.53 MB) · [可攜版 .zip](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-windows-x64.zip) · [R2 鏡像](https://dl.tailremote.com/releases/latest/TailRemote-windows-x64-setup.exe) |
-| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/LewisOrton/tailremote/releases/latest) (~0.30 MB) · [支援矩陣](../../linux/README.md) |
+| **macOS** | macOS 13.0+ (Apple Silicon) | [FangRemote-arm64.dmg](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-arm64.dmg) (0.57 MB) |
+| **Windows** | Windows 10 / 11 (x64) | [FangRemote-windows-x64-setup.exe](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64-setup.exe) (0.53 MB) · [可攜版 .zip](https://github.com/JustinChasez/fangremote/releases/latest/download/FangRemote-windows-x64.zip) |
+| **Linux** | Wayland · Arch (x86_64) · Ubuntu / Debian (amd64 / arm64) | [Arch `.pkg.tar.zst` & Ubuntu/Debian `.deb`](https://github.com/JustinChasez/fangremote/releases/latest) (~0.30 MB) · [支援矩陣](../../linux/README.md) |
 
-1. **安裝主機端** - macOS 將 **TailRemote.app** 拖入 `/Applications` 並授予**螢幕錄製**與**輔助使用**權限；Windows 執行單檔安裝程式（詳見 [windows/README.md](../../windows/README.md)）；Linux (Wayland) 安裝 `.pkg.tar.zst` 或 `.deb` 套件並啟用 `tailremote-host.service`（完整支援矩陣見 [linux/README.md](../../linux/README.md)）。
+1. **安裝主機端** - macOS 將 **FangRemote.app** 拖入 `/Applications` 並授予**螢幕錄製**與**輔助使用**權限；Windows 執行單檔安裝程式（詳見 [windows/README.md](../../windows/README.md)）；Linux (Wayland) 安裝 `.pkg.tar.zst` 或 `.deb` 套件並啟用 `fangremote-host.service`（完整支援矩陣見 [linux/README.md](../../linux/README.md)）。
 2. **啟用 HTTPS Certificates** - 在 [Tailscale 管理主控台](https://login.tailscale.com/admin/dns) 啟用 HTTPS 憑證；或切換為**區域網路 / VPN** 模式，相容本機區網、Headscale、NetBird、ZeroTier 或自建 WireGuard。
-3. **開啟即連** - 在任意瀏覽器開啟 `https://<你的主機名稱>.ts.net:7443`，或掃描 TailRemote 視窗中的 QR Code；無需安裝 TailRemote 檢視端（Tailscale 模式需裝置已加入 tailnet，區域網路 / VPN 模式可直接開啟）。
+3. **開啟即連** - 在任意瀏覽器開啟 `https://<你的主機名稱>.ts.net:7443`，或掃描 FangRemote 視窗中的 QR Code；無需安裝 FangRemote 檢視端（Tailscale 模式需裝置已加入 tailnet，區域網路 / VPN 模式可直接開啟）。
 
 > **嚴格的 Tailscale 權限 / 防火牆：** 網頁介面使用 `tcp:7443`，WebRTC 媒體使用暫時點對點 UDP（`udp:*`）。請同時允許檢視端連往主機端的這兩條通道，避免 ICE 停在 `checking`。
 
@@ -72,14 +72,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/compare-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/compare-light.svg" />
-  <img src="../assets/compare-dark.svg" width="800" alt="TailRemote 與 TeamViewer、RustDesk、Parsec 和 Moonlight + Sunshine 的功能比較" />
+  <img src="../assets/compare-dark.svg" width="800" alt="FangRemote 與 TeamViewer、RustDesk、Parsec 和 Moonlight + Sunshine 的功能比較" />
 </picture>
 </div>
 
 <details>
 <summary>查看完整文字比較表</summary>
 
-| | **TailRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
+| | **FangRemote** | TeamViewer | RustDesk | Parsec | Moonlight + Sunshine |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **瀏覽器控制端（免裝應用程式）** | **任意瀏覽器** | 付費 / 需帳號 | Pro / 預覽 | Chromium（Windows 被控端） | 不支援 |
 | **被控端大小** | **~0.5 MB** (macOS / Win / Linux) | 65–200 MB | 26–89 MB | 安裝後 50–120 MB（下載器 3–5 MB） | 10–43 MB (Sunshine) |
@@ -104,13 +104,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/arch-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/arch-light.svg" />
-  <img src="../assets/arch-dark.svg" width="900" alt="TailRemote 零中繼 P2P 架構：任意瀏覽器透過 Tailscale WireGuard 或區域網路以 WebRTC DTLS/SRTP 直連 macOS、Windows 或 Linux 主機端，無須雲端中繼伺服器" />
+  <img src="../assets/arch-dark.svg" width="900" alt="FangRemote 零中繼 P2P 架構：任意瀏覽器透過 Tailscale WireGuard 或區域網路以 WebRTC DTLS/SRTP 直連 macOS、Windows 或 Linux 主機端，無須雲端中繼伺服器" />
 </picture>
 <br /><br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="../assets/stack-light.svg" />
-  <img src="../assets/stack-dark.svg" width="900" alt="TailRemote 無框架原生軟體架構：採用 ScreenCaptureKit、DXGI 與 Wayland/PipeWire 擷取畫面，VideoToolbox、NVENC/AMF/QSV 與 VA-API 硬體 HEVC 編碼及自製 TailRTC，不依賴 Electron 或 Qt" />
+  <img src="../assets/stack-dark.svg" width="900" alt="FangRemote 無框架原生軟體架構：採用 ScreenCaptureKit、DXGI 與 Wayland/PipeWire 擷取畫面，VideoToolbox、NVENC/AMF/QSV 與 VA-API 硬體 HEVC 編碼及自製 TailRTC，不依賴 Electron 或 Qt" />
 </picture>
 </div>
 
@@ -125,14 +125,14 @@
 
 ## CLI 與 AI Agent 自動化
 
-macOS、Windows 與 Linux 均內建純文字輸出的 `tailremote` CLI，方便人與 AI Agent 直接讀取（完整 Agent 說明見 [SKILL.md](../../SKILL.md)）：
+macOS、Windows 與 Linux 均內建純文字輸出的 `fangremote` CLI，方便人與 AI Agent 直接讀取（完整 Agent 說明見 [SKILL.md](../../SKILL.md)）：
 
 ```sh
-tailremote start                                           # 背景啟動主機端並輸出網址 (Linux: tailremote up)
-tailremote status                                          # 查詢網址、顯示器、權限、連線與線上節點
-tailremote wake <peer|mac>                                 # 透過區域網路或 Tailnet 中繼喚醒休眠節點 (macOS / Windows)
-tailremote display add --width 1920 --height 1080 --hidpi  # 建立 2x HiDPI 虛擬顯示器 (macOS)
-tailremote stop                                            # 停止主機端 (Linux: systemctl --user stop tailremote-host.service)
+fangremote start                                           # 背景啟動主機端並輸出網址 (Linux: fangremote up)
+fangremote status                                          # 查詢網址、顯示器、權限、連線與線上節點
+fangremote wake <peer|mac>                                 # 透過區域網路或 Tailnet 中繼喚醒休眠節點 (macOS / Windows)
+fangremote display add --width 1920 --height 1080 --hidpi  # 建立 2x HiDPI 虛擬顯示器 (macOS)
+fangremote stop                                            # 停止主機端 (Linux: systemctl --user stop fangremote-host.service)
 ```
 
 <details>
@@ -143,7 +143,7 @@ tailremote stop                                            # 停止主機端 (Li
 ```sh
 # macOS (Swift 5.10+ / Xcode Command Line Tools)
 ./macos/install.sh
-open ~/Applications/TailRemote.app
+open ~/Applications/FangRemote.app
 
 # Windows (CMake 3.24+ / Visual Studio 2022 Build Tools)
 .\windows\build.ps1 -Architecture x64
@@ -161,15 +161,15 @@ Apple 公證（`macos/release.sh`）、基準測試與端對端測試指南請�
 
 ## 理念
 
-TailRemote 是一個**有主見的開源（非開放貢獻）專案**，程式碼以潔淨室方式維護，因此不需要也不接受外部 Pull Request 與程式碼修補或實作建議（外部 PR 會自動關閉）。真正有幫助的參與方式是建立 [Issue](https://github.com/LewisOrton/tailremote/issues)，提供清楚的 Bug 回報與重現步驟、測試案例、實際環境診斷資訊（如 `tailremote status`）或功能與設計方向建議。
+FangRemote 是一個**有主見的開源（非開放貢獻）專案**，程式碼以潔淨室方式維護，因此不需要也不接受外部 Pull Request 與程式碼修補或實作建議（外部 PR 會自動關閉）。真正有幫助的參與方式是建立 [Issue](https://github.com/JustinChasez/fangremote/issues)，提供清楚的 Bug 回報與重現步驟、測試案例、實際環境診斷資訊（如 `fangremote status`）或功能與設計方向建議。
 
 <br />
 
 ## 贊助支持
 
-如果 TailRemote 幫你省下了遠端桌面訂閱費或解決了麻煩，歡迎請作者喝杯咖啡，支持後續開發：
+如果 FangRemote 幫你省下了遠端桌面訂閱費或解決了麻煩，歡迎請作者喝杯咖啡，支持後續開發：
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20TailRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20FangRemote-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000000)](https://buymeacoffee.com/lewisorton)
 
 ---
 

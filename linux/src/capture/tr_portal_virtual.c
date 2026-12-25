@@ -100,7 +100,7 @@ bool tr_portal_virtual_token_path(char *out, size_t cap) {
     if (!out || cap == 0) {
         return false;
     }
-    const char *override = getenv("TAILREMOTE_PORTAL_VIRTUAL_TOKEN_PATH");
+    const char *override = getenv("FANGREMOTE_PORTAL_VIRTUAL_TOKEN_PATH");
     if (override && override[0]) {
         int n = snprintf(out, cap, "%s", override);
         return n > 0 && (size_t)n < cap;
@@ -233,7 +233,7 @@ static void probe_kwin_version(int *major_out, int *minor_out) {
 }
 
 static uint32_t query_portal_available_source_types(void) {
-#ifndef TAILREMOTE_HAS_SDBUS
+#ifndef FANGREMOTE_HAS_SDBUS
     return 0u;
 #else
     sd_bus *bus = NULL;
@@ -260,7 +260,7 @@ tr_portal_vdisp_caps_t tr_portal_detect_vdisp_caps(void) {
         probe_kwin_version(&kwin_maj, &kwin_min);
     }
     tr_portal_vdisp_caps_t caps = tr_portal_eval_vdisp_caps(desktop, avail, kwin_maj, kwin_min);
-#ifndef TAILREMOTE_HAS_LIBEI
+#ifndef FANGREMOTE_HAS_LIBEI
     caps.virtual_displays = false;
     caps.display_modes = false;
 #endif

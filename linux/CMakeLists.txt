@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(TailRemoteLinux LANGUAGES C)
+project(FangRemoteLinux LANGUAGES C)
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_C_STANDARD_REQUIRED ON)
@@ -196,22 +196,22 @@ set(TR_LINUX_SOURCES
   ${TR_WL_GENERATED_HDRS}
 )
 
-add_executable(tailremote ${TR_LINUX_SOURCES})
-target_include_directories(tailremote PRIVATE
+add_executable(fangremote ${TR_LINUX_SOURCES})
+target_include_directories(fangremote PRIVATE
   "${CMAKE_CURRENT_SOURCE_DIR}/include"
   "${CMAKE_CURRENT_SOURCE_DIR}/src"
   "${TR_SHARED_DIR}"
   "${CMAKE_CURRENT_BINARY_DIR}"
 )
-if(NOT DEFINED TAILREMOTE_VERSION)
-  set(TAILREMOTE_VERSION "2.0.0")
+if(NOT DEFINED FANGREMOTE_VERSION)
+  set(FANGREMOTE_VERSION "2.0.0")
 endif()
-target_compile_definitions(tailremote PRIVATE
-  TAILREMOTE_VERSION="${TAILREMOTE_VERSION}"
-  TAILREMOTE_HAS_VAAPI=1
+target_compile_definitions(fangremote PRIVATE
+  FANGREMOTE_VERSION="${FANGREMOTE_VERSION}"
+  FANGREMOTE_HAS_VAAPI=1
   _GNU_SOURCE
 )
-target_compile_options(tailremote PRIVATE
+target_compile_options(fangremote PRIVATE
   -Wall -Wextra -Werror
   $<$<C_COMPILER_ID:GNU>:-Wno-format-truncation>
   $<$<CONFIG:Release>:${TR_RELEASE_OPT_FLAG} -ffunction-sections -fdata-sections -fvisibility=hidden -fno-exceptions -fno-unwind-tables -fno-asynchronous-unwind-tables -fomit-frame-pointer -fno-ident -fmerge-all-constants>
@@ -222,12 +222,12 @@ set_source_files_properties(src/encoder/tr_sw_csc.c PROPERTIES
 )
 set_source_files_properties(${TR_WL_GENERATED_SRCS} PROPERTIES COMPILE_OPTIONS "-Wno-unused-parameter")
 
-target_link_options(tailremote PRIVATE
+target_link_options(fangremote PRIVATE
   $<$<CONFIG:Release>:-Wl,--gc-sections -Wl,--as-needed -Wl,--build-id=none>
   $<$<AND:$<CONFIG:Release>,$<BOOL:${TR_HAVE_LD_PACK_REL}>>:-Wl,-z,pack-relative-relocs>
   $<$<AND:$<CONFIG:Release>,$<C_COMPILER_ID:GNU>>:-flto=auto>
 )
-target_link_libraries(tailremote PRIVATE
+target_link_libraries(fangremote PRIVATE
   tailrtc
   tailopus
   tailhttp
@@ -237,15 +237,15 @@ target_link_libraries(tailremote PRIVATE
   m
 )
 if(PIPEWIRE_FOUND)
-  target_compile_definitions(tailremote PRIVATE TAILREMOTE_HAS_PIPEWIRE=1)
-  target_link_libraries(tailremote PRIVATE PkgConfig::PIPEWIRE)
+  target_compile_definitions(fangremote PRIVATE FANGREMOTE_HAS_PIPEWIRE=1)
+  target_link_libraries(fangremote PRIVATE PkgConfig::PIPEWIRE)
 endif()
 if(SYSTEMD_FOUND)
-  target_compile_definitions(tailremote PRIVATE TAILREMOTE_HAS_SDBUS=1)
-  target_link_libraries(tailremote PRIVATE PkgConfig::SYSTEMD)
+  target_compile_definitions(fangremote PRIVATE FANGREMOTE_HAS_SDBUS=1)
+  target_link_libraries(fangremote PRIVATE PkgConfig::SYSTEMD)
 endif()
 if(TR_HAS_FRACTIONAL_SCALE)
-  target_compile_definitions(tailremote PRIVATE TAILREMOTE_HAS_FRACTIONAL_SCALE=1)
+  target_compile_definitions(fangremote PRIVATE FANGREMOTE_HAS_FRACTIONAL_SCALE=1)
 endif()
 
 include(CTest)
@@ -301,7 +301,7 @@ if(BUILD_TESTING)
     $<$<C_COMPILER_ID:GNU>:-Wno-format-truncation>
   )
   target_link_libraries(test_update_check PRIVATE pthread m)
-  add_test(NAME test_update_check COMMAND test_update_check $<TARGET_FILE:tailremote>)
+  add_test(NAME test_update_check COMMAND test_update_check $<TARGET_FILE:fangremote>)
 
   add_executable(test_wol
     tests/test_wol.c
@@ -495,11 +495,11 @@ if(BUILD_TESTING)
     m
   )
   if(PIPEWIRE_FOUND)
-    target_compile_definitions(test_portal_pipewire PRIVATE TAILREMOTE_HAS_PIPEWIRE=1)
+    target_compile_definitions(test_portal_pipewire PRIVATE FANGREMOTE_HAS_PIPEWIRE=1)
     target_link_libraries(test_portal_pipewire PRIVATE PkgConfig::PIPEWIRE)
   endif()
   if(SYSTEMD_FOUND)
-    target_compile_definitions(test_portal_pipewire PRIVATE TAILREMOTE_HAS_SDBUS=1)
+    target_compile_definitions(test_portal_pipewire PRIVATE FANGREMOTE_HAS_SDBUS=1)
     target_link_libraries(test_portal_pipewire PRIVATE PkgConfig::SYSTEMD)
   endif()
   add_test(NAME test_portal_pipewire COMMAND test_portal_pipewire)
@@ -595,9 +595,9 @@ if(BUILD_TESTING)
 endif()
 
 if(LIBEI_FOUND AND SYSTEMD_FOUND)
-  foreach(target tailremote test_portal_pipewire)
+  foreach(target fangremote test_portal_pipewire)
     if(TARGET ${target})
-      target_compile_definitions(${target} PRIVATE TAILREMOTE_HAS_LIBEI=1)
+      target_compile_definitions(${target} PRIVATE FANGREMOTE_HAS_LIBEI=1)
       target_link_libraries(${target} PRIVATE PkgConfig::LIBEI)
     endif()
   endforeach()

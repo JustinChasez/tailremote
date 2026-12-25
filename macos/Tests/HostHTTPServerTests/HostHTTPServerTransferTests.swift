@@ -1,7 +1,7 @@
 import Foundation
 import os
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 extension HostHTTPServerTests {
     func testHTTPTransferPacerStateMachine() {

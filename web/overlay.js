@@ -186,8 +186,8 @@ export function initOverlay({
   load,
 } = {}) {
   let hostUpdating = false;
-  let completedUpdateVersion = sessionStorage.getItem('tailremote-updated-version');
-  sessionStorage.removeItem('tailremote-updated-version');
+  let completedUpdateVersion = sessionStorage.getItem('fangremote-updated-version');
+  sessionStorage.removeItem('fangremote-updated-version');
   let updatePollTimer;
   let updatePollGeneration = 0;
   let hudTimer;
@@ -257,7 +257,7 @@ export function initOverlay({
       hostUpdating = false;
       ++updatePollGeneration;
       clearTimeout(updatePollTimer);
-      sessionStorage.removeItem('tailremote-updated-version');
+      sessionStorage.removeItem('fangremote-updated-version');
       completedUpdateVersion = null;
       const session = getCurrent();
       if (session?.pc.connectionState === 'connected') {
@@ -273,7 +273,7 @@ export function initOverlay({
     }
     if (update?.state !== 'installing' || hostUpdating) return;
     panels.closePanel();
-    sessionStorage.setItem('tailremote-updated-version', update.available || '');
+    sessionStorage.setItem('fangremote-updated-version', update.available || '');
     showConnection(t('update.reconnectingTitle', { version: update.available || '' }));
     hostUpdating = true;
     $('connectionSub').textContent = t('update.reconnectingSub');

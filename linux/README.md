@@ -6,16 +6,16 @@ Native C11 Wayland host with PipeWire audio, Wayland/portal capture and input, h
 
 - **Arch Linux / Omarchy (x86_64):**
   ```sh
-  sudo pacman -U tailremote-*.pkg.tar.zst
-  systemctl --user enable --now tailremote-host.service
+  sudo pacman -U fangremote-*.pkg.tar.zst
+  systemctl --user enable --now fangremote-host.service
   ```
 - **Ubuntu 24.04+ / Debian (amd64 / arm64):**
   ```sh
-  sudo apt install ./tailremote*amd64.deb   # or tailremote*arm64.deb
-  systemctl --user enable --now tailremote-host.service
+  sudo apt install ./fangremote*amd64.deb   # or fangremote*arm64.deb
+  systemctl --user enable --now fangremote-host.service
   ```
 
-Enable HTTPS Certificates in your [Tailscale Admin Console](https://login.tailscale.com/admin/dns) (or switch TailRemote to **LAN / VPN** mode), then run `tailremote status` or open the Hub UI (`tailremote`) to connect.
+Enable HTTPS Certificates in your [Tailscale Admin Console](https://login.tailscale.com/admin/dns) (or switch FangRemote to **LAN / VPN** mode), then run `fangremote status` or open the Hub UI (`fangremote`) to connect.
 
 ## Support Matrix
 

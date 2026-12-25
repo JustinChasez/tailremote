@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 final class BinaryControlFrameTests: XCTestCase {
     private static func assertTruncatedFails(_ frame: Data, minValidLength: Int, file: StaticString = #filePath, line: UInt = #line) {

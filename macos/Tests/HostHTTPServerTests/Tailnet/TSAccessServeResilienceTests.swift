@@ -1,6 +1,6 @@
 import Foundation
 import XCTest
-@testable import TailRemote
+@testable import FangRemote
 
 final class TSAccessServeResilienceTests: XCTestCase {
     private var tempDir: URL!
