@@ -108,6 +108,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             PlatformStatusCache.shared.invalidate()
         }
 
+        // Waits for Accessibility without prompting at launch; the menu toggle prompts.
+        if !uiTestMode { ChordForwarder.start() }
+
         let resources = Bundle.main.resourceURL!.appendingPathComponent("Web")
         let transfer = host.transfer
         server = HostHTTPServer(
@@ -383,6 +386,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         if let updateTitle {
             menu.addItem(withTitle: updateTitle, action: #selector(checkForUpdates), keyEquivalent: "").target = self
         }
+        let forwardItem = NSMenuItem(title: AppLanguage.t("menu.forwardCmdTab"),
+                                     action: #selector(toggleForwardCmdTab), keyEquivalent: "")
+        forwardItem.target = self
+        forwardItem.state = ChordForwarder.isEnabled ? .on : .off
+        menu.addItem(forwardItem)
         menu.addItem(.separator())
         menu.addItem(withTitle: AppLanguage.t("menu.quit"), action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
     }
@@ -397,6 +405,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         case .checking, .downloading, .verifying, .installing:
             break
         }
+    }
+
+    @objc private func toggleForwardCmdTab() {
+        ChordForwarder.setEnabled(!ChordForwarder.isEnabled)
     }
 
     func menuWillOpen(_ menu: NSMenu) {

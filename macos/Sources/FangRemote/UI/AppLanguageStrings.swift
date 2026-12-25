@@ -112,6 +112,7 @@ extension AppLanguage {
     time.minAgo
     time.hourAgo
     time.dayAgo
+    menu.forwardCmdTab
     """
 
     private static let rawTables: [(String, String)] = [
@@ -186,6 +187,7 @@ extension AppLanguage {
         {n}m ago
         {n}h ago
         {n}d ago
+        Forward ⌘Tab to Remote Device
         """),
         ("zh-Hans", """
         FangRemote · 仅本地
@@ -258,6 +260,7 @@ extension AppLanguage {
         {n} 分钟前
         {n} 小时前
         {n} 天前
+        将 ⌘Tab 发送到远程设备
         """),
         ("zh-Hant", """
         FangRemote · 僅本機
@@ -330,6 +333,7 @@ extension AppLanguage {
         {n} 分鐘前
         {n} 小時前
         {n} 天前
+        將 ⌘Tab 傳送到遠端裝置
         """),
         ("ja", """
         FangRemote · ローカル

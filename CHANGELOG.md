@@ -3,6 +3,13 @@
 All notable changes to FangRemote are documented in this file.
 Each release section is the single source of truth for GitHub Release notes (extracted via `python3 scripts/extract-changelog.py <version>`).
 
+## v2.5.0 (2026-12-25)
+
+### Highlights
+- **Forward ⌘Tab to the remote device (macOS client)**: While a FangRemote viewer window is frontmost, ⌘Tab / ⌘⇧Tab is captured on the client Mac and forwarded to the remote machine instead of switching local apps. Menu bar toggle "Forward ⌘Tab to Remote Device" (on by default; requires Accessibility permission).
+- **Rebrand to FangRemote**: app name, bundle ID (`com.vampirecoder.fangremote`), CLI command (`fangremote`), and discovery protocol identifiers renamed; not interoperable with previous TailRemote builds.
+- **Signed installer sizes**: macOS `597 KB` `.dmg` (`506 KB` ARM64 `.tar.xz` OTA); Windows/Linux packages not rebuilt for this release.
+
 ## v2.4.0 (2026-12-21)
 
 > Native apps for iPad, Android, Desktop & Steam Deck: [tailremote.com/apps](https://tailremote.com/apps/) (feedback: [#179](https://github.com/LewisOrton/tailremote/issues/179)).
